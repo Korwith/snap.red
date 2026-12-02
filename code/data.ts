@@ -52,6 +52,11 @@ const Data: Database = {
         },
 
         images: {
+            "11/30/26": {
+                name: 'Gambrill State Park',
+                id: ["0335", "0327","0333","0337","0338","0340","0342","0347","0351","0362"],
+                camera: CameraConfigNikonS7000
+            },
             '11/20/26': {
                 name: 'Gambrill State Park',
                 id: ["0232", "0222","0226","0251","DSCN6385","DSCN6397","DSCN6403","DSCN6411","DSCN6414","DSCN6416","DSCN6420"],
