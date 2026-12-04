@@ -52,10 +52,17 @@ const Data: Database = {
         },
 
         images: {
+            '12/01/26': {
+                name: 'Downtown Frederick',
+                id: ["0404","DSCN6450", "0400"],
+                camera: CameraConfigNikonS7000,
+                custom_icons: EntryIconHeart,
+                hover_color: HoverColorPink,
+            },
             "11/30/26": {
                 name: 'Gambrill State Park',
                 id: ["0335", "0327","0333","0337","0338","0340","0342","0347","0351","0362"],
-                camera: CameraConfigNikonS7000
+                camera: CameraConfigApple14
             },
             '11/20/26': {
                 name: 'Gambrill State Park',
