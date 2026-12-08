@@ -52,6 +52,13 @@ const Data: Database = {
         },
 
         images: {
+            '12/07/26': {
+                name: 'Downtown Frederick',
+                id: ["0519", "0505", "0533"],
+                camera: CameraConfigApple14,
+                custom_icons: EntryIconHeart,
+                hover_color: HoverColorPink,
+            },
             '12/01/26': {
                 name: 'Downtown Frederick',
                 id: ["0404","DSCN6450", "0400"],
