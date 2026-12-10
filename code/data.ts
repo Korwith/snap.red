@@ -68,7 +68,7 @@ const Data: Database = {
             },
             '12/01/26': {
                 name: 'Downtown Frederick',
-                id: ["0404", 'DSCN6450', "0400"],
+                id: ["DSCN6450", "0404", "0400"],
                 camera: CameraConfigNikonS7000,
                 custom_icons: EntryIconHeart,
                 hover_color: HoverColorPink,
