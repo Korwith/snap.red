@@ -80,6 +80,11 @@ const Data: Database = {
                 custom_icons: EntryIconHeart,
                 hover_color: HoverColorPink
             },
+            '12/02/26': {
+                name: 'Gambrill State Park',
+                id: ['DSCN6476'],
+                camera: CameraConfigNikonS7000,
+            },
             '12/01/26': {
                 name: 'Downtown Frederick',
                 id: ["DSCN6450", "0404", "0400"],
