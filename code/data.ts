@@ -59,6 +59,13 @@ const Data: Database = {
                 custom_icons: EntryIconHeart,
                 hover_color: HoverColorPink
             },
+            '12/09/26': {
+                name: 'Boonsboro, MD',
+                id: ["DSCN6517", "DSCN6501","DSCN6516","DSCN6528", "DSCN6527"],
+                camera: CameraConfigNikonS7000,
+                custom_icons: EntryIconHeart,
+                hover_color: HoverColorPink
+            },
             '12/07/26': {
                 name: 'Downtown Frederick',
                 id: ["0519", "0505", "0533"],
