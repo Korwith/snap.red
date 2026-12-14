@@ -52,6 +52,13 @@ const Data: Database = {
         },
 
         images: {
+            '12/13/26': {
+                name: 'High Rock',
+                id: ["DSCN6544","DSCN6564","DSCN6574"],
+                camera: CameraConfigNikonS7000,
+                custom_icons: EntryIconHeart,
+                hover_color: HoverColorPink
+            },
             '12/07/26': {
                 name: 'Downtown Frederick',
                 id: ["0519", "0505", "0533"],
