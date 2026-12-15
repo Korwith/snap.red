@@ -54,14 +54,14 @@ const Data: Database = {
         images: {
             '12/13/26': {
                 name: 'High Rock',
-                id: ["DSCN6544","DSCN6564","DSCN6574"],
+                id: ["DSCN6544", "DSCN6564", "DSCN6574"],
                 camera: CameraConfigNikonS7000,
                 custom_icons: EntryIconHeart,
                 hover_color: HoverColorPink
             },
             '12/09/26': {
                 name: 'Boonsboro, MD',
-                id: ["DSCN6517", "DSCN6501","DSCN6516","DSCN6528", "DSCN6527"],
+                id: ["DSCN6517", "DSCN6501", "DSCN6516", "DSCN6528", "DSCN6527"],
                 camera: CameraConfigNikonS7000,
                 custom_icons: EntryIconHeart,
                 hover_color: HoverColorPink
@@ -75,15 +75,17 @@ const Data: Database = {
             },
             '12/03/26': {
                 name: 'Gaithersburg, MD',
-                id: ["0438","0441","0452"],
+                id: ["0438", "0441", "0452"],
                 camera: CameraConfigApple14,
                 custom_icons: EntryIconHeart,
                 hover_color: HoverColorPink
             },
             '12/02/26': {
-                name: 'Gambrill State Park',
-                id: ['DSCN6476'],
+                name: 'Downtown Frederick',
+                id: ['0426', 'DSCN6476'],
                 camera: CameraConfigNikonS7000,
+                custom_icons: EntryIconHeart,
+                hover_color: HoverColorPink
             },
             '12/01/26': {
                 name: 'Downtown Frederick',
@@ -94,12 +96,12 @@ const Data: Database = {
             },
             "11/30/26": {
                 name: 'Gambrill State Park',
-                id: ["0335", "0327","0333","0337","0338","0340","0342","0347","0351","0362"],
+                id: ["0335", "0327", "0333", "0337", "0338", "0340", "0342", "0347", "0351", "0362"],
                 camera: CameraConfigApple14
             },
             '11/20/26': {
                 name: 'Gambrill State Park',
-                id: ["0232", "0222","0226","0251","DSCN6385","DSCN6397","DSCN6403","DSCN6411","DSCN6414","DSCN6416","DSCN6420"],
+                id: ["0232", "0222", "0226", "0251", "DSCN6385", "DSCN6397", "DSCN6403", "DSCN6411", "DSCN6414", "DSCN6416", "DSCN6420"],
                 camera: CameraConfigNikonS7000,
             },
             '11/16/26': {
