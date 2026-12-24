@@ -57,6 +57,11 @@ const Data: Database = {
                 id: ["0656","0670","0674"],
                 camera: CameraConfigApple14,
             },
+            '12/21/26': {
+                name: 'Gambrill State Park',
+                id: ["DSCN6635", "0644","0646","0649","DSCN6614","DSCN6642"],
+                camera: CameraConfigNikonS7000,
+            },
             '12/20/26': {
                 name: 'Fountain Rock Park',
                 id: ["DSCN6610", "DSCN6602","DSCN6606","DSCN6612"],
