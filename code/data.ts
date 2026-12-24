@@ -52,6 +52,11 @@ const Data: Database = {
         },
 
         images: {
+            '12/22/26': {
+                name: 'Gambrill State Park',
+                id: ["0656","0670","0674"],
+                camera: CameraConfigApple14,
+            },
             '12/20/26': {
                 name: 'Fountain Rock Park',
                 id: ["DSCN6610", "DSCN6602","DSCN6606","DSCN6612"],
@@ -62,6 +67,7 @@ const Data: Database = {
             '12/13/26': {
                 name: 'High Rock',
                 id: ["DSCN6544", "DSCN6564", "DSCN6574"],
+                people: ['Brittany'],
                 camera: CameraConfigNikonS7000,
                 custom_icons: EntryIconHeart,
                 hover_color: HoverColorPink
@@ -69,6 +75,7 @@ const Data: Database = {
             '12/09/26': {
                 name: 'Boonsboro, MD',
                 id: ["DSCN6517", "DSCN6501", "DSCN6516", "DSCN6528", "DSCN6527"],
+                people: ['Brittany'],
                 camera: CameraConfigNikonS7000,
                 custom_icons: EntryIconHeart,
                 hover_color: HoverColorPink
@@ -76,6 +83,7 @@ const Data: Database = {
             '12/07/26': {
                 name: 'Downtown Frederick',
                 id: ["0519", "0505", "0533"],
+                people: ['Brittany'],
                 camera: CameraConfigApple14,
                 custom_icons: EntryIconHeart,
                 hover_color: HoverColorPink,
@@ -83,6 +91,7 @@ const Data: Database = {
             '12/03/26': {
                 name: 'Gaithersburg, MD',
                 id: ["0438", "0441", "0452"],
+                people: ['Brittany'],
                 camera: CameraConfigApple14,
                 custom_icons: EntryIconHeart,
                 hover_color: HoverColorPink
@@ -90,6 +99,7 @@ const Data: Database = {
             '12/02/26': {
                 name: 'Downtown Frederick',
                 id: ['0426', 'DSCN6476'],
+                people: ['Brittany'],
                 camera: CameraConfigNikonS7000,
                 custom_icons: EntryIconHeart,
                 hover_color: HoverColorPink
@@ -97,6 +107,7 @@ const Data: Database = {
             '12/01/26': {
                 name: 'Downtown Frederick',
                 id: ["DSCN6450", "0404", "0400"],
+                people: ['Brittany'],
                 camera: CameraConfigNikonS7000,
                 custom_icons: EntryIconHeart,
                 hover_color: HoverColorPink,
