@@ -69,6 +69,14 @@ const Data: Database = {
                 custom_icons: EntryIconHeart,
                 hover_color: HoverColorPink
             },
+            '12/16/26': {
+                name: 'Downtown Frederick',
+                id: ["DSCN6580","DSCN6583","DSCN6584","DSCN6585"],
+                people: ['Brittany'],
+                camera: CameraConfigApple14,
+                custom_icons: EntryIconHeart,
+                hover_color: HoverColorPink,
+            },
             '12/13/26': {
                 name: 'High Rock',
                 id: ["DSCN6544", "DSCN6564", "DSCN6574"],
