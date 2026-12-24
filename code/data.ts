@@ -52,6 +52,13 @@ const Data: Database = {
         },
 
         images: {
+            '12/20/26': {
+                name: 'Fountain Rock Park',
+                id: ["DSCN6610", "DSCN6602","DSCN6606","DSCN6612"],
+                camera: CameraConfigNikonS7000,
+                custom_icons: EntryIconHeart,
+                hover_color: HoverColorPink
+            },
             '12/13/26': {
                 name: 'High Rock',
                 id: ["DSCN6544", "DSCN6564", "DSCN6574"],
