@@ -71,7 +71,7 @@ const Data: Database = {
             },
             '12/16/26': {
                 name: 'Downtown Frederick',
-                id: ["DSCN6580","DSCN6583","DSCN6584","DSCN6585"],
+                id: ["DSCN6583", "DSCN6580","DSCN6584","DSCN6585"],
                 people: ['Brittany'],
                 camera: CameraConfigApple14,
                 custom_icons: EntryIconHeart,
